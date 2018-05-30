@@ -8,11 +8,11 @@ Its sections are:
 
 Here you can specify
 
-    **starting**: < startingroom >
+    starting: < startingroom >
 
-    **baseset**: < initial set variables list - comma separated >
+    baseset: < initial set variables list - comma separated >
 
-    **baseinventory**: < initial object list - comma separated >
+    baseinventory: < initial object list - comma separated >
 
 **actors**
 In this section you must define the actors lists, setting name, description, icon and default behaviors for verbs. Example:
