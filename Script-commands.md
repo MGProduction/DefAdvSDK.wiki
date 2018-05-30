@@ -91,14 +91,23 @@ Check if < object > is not in your inventory
 **endif**
 
 Note: you can nest if else endif
+
     ifhave: aaa
+
         ifhave: bbb
+
                  moveto: 100,10
+
         else:
+
                  moveto: 150,10
+
         endif:
+
     else:
+
         say: I cannot reach it because I miss aaa
+
     endif:
 
 ### Others (undocumented)
